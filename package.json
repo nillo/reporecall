@@ -14,12 +14,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/proofofwork-agency/reporecall.git"
+    "url": "git+https://github.com/nillo/reporecall.git"
   },
   "bugs": {
-    "url": "https://github.com/proofofwork-agency/reporecall/issues"
+    "url": "https://github.com/nillo/reporecall/issues"
   },
-  "homepage": "https://github.com/proofofwork-agency/reporecall#readme",
+  "homepage": "https://github.com/nillo/reporecall#readme",
   "keywords": [
     "reporecall",
     "codebase-memory",
@@ -45,7 +45,7 @@
     "docs",
     "LICENSE"
   ],
-  "author": "ProofOfWork / Danillo Felix <danillo@proofofwork.agency>",
+  "author": "Danillo Felixdaal (https://github.com/nillo)",
   "bin": {
     "reporecall": "dist/memory.js",
     "memory": "dist/memory.js"

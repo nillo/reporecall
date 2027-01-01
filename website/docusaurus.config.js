@@ -59,7 +59,7 @@ const config = {
           sidebarPath: require.resolve('./sidebars.js'),
           routeBasePath: 'docs',
           editUrl:
-            'https://github.com/proofofwork-agency/reporecall/tree/main/website/',
+            'https://github.com/nillo/reporecall/tree/main/website/',
         },
         blog: false,
         theme: {
@@ -116,7 +116,7 @@ const config = {
             position: 'right',
           },
           {
-            href: 'https://github.com/proofofwork-agency/reporecall',
+            href: 'https://github.com/nillo/reporecall',
             label: 'GitHub',
             position: 'right',
           },
@@ -139,7 +139,7 @@ const config = {
             items: [
               {
                 label: 'GitHub',
-                href: 'https://github.com/proofofwork-agency/reporecall',
+                href: 'https://github.com/nillo/reporecall',
               },
               {
                 label: 'npm',
@@ -149,7 +149,7 @@ const config = {
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} ProofOfWork. Built with Docusaurus.`,
+        copyright: `Copyright © ${new Date().getFullYear()} Danillo Felixdaal. Built with Docusaurus.`,
       },
       prism: {
         theme: themes.github,
